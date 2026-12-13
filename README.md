@@ -1,4 +1,4 @@
-# Shrouq Ahmed — AI & Data Analytics Engineer · Portfolio
+# Shrouq Ahmed — AI & Analytics Engineer · Portfolio
 
 Personal portfolio for **Shrouq Ahmed**, AI & Analytics Engineer and fourth-year
 Information Systems student at Modern Academy Maadi (Class of 2027). Built as a
