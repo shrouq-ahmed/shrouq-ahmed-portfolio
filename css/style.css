@@ -1,5 +1,5 @@
 /* ============================================================
-   Shrouq — AI & Data Analytics · Portfolio
+   Shrouq Ahmed — AI & Data Analytics · Portfolio
    css/style.css — all site styles (plain CSS, no build step)
 
    Contents
@@ -123,7 +123,7 @@ header{
 html[data-theme="light"] .brand-mark .logo-for-dark{display:none}
 html[data-theme="light"] .brand-mark .logo-for-light{display:block}
 .foot-logo{line-height:0;flex:none}
-.foot-logo img{width:140px;height:auto;display:block}
+.foot-logo img{width:min(300px,72vw);height:auto;display:block}
 .foot-logo .logo-for-light{display:none}
 html[data-theme="light"] .foot-logo .logo-for-dark{display:none}
 html[data-theme="light"] .foot-logo .logo-for-light{display:block}

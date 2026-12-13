@@ -1,5 +1,5 @@
 /* ============================================================
-   Shrouq — AI & Data Analytics · Portfolio
+   Shrouq Ahmed — AI & Data Analytics · Portfolio
    js/main.js — all site behaviour (plain JavaScript, no build step)
 
    Contents
@@ -25,19 +25,19 @@
   var CERTS = [
     { img:"assets/images/cert-orange.jpg", title:"Data Analysis using AI", issuer:"Orange Digital Center",
       date:"26–30 July 2026", detail:"30 hours · Grade 95%", grade:"Grade 95%", color:"var(--coral)",
-      alt:"Orange Digital Center certificate: Shrouq completed Data Analysis using AI, 26 to 30 July 2026, grade 95%" },
+      alt:"Orange Digital Center certificate: Shrouq Ahmed completed Data Analysis using AI, 26 to 30 July 2026, grade 95%" },
     { img:"assets/images/cert-gdg.jpg", title:"Data Analysis Track", issuer:"Google Developer Groups on Campus",
       date:"2026", detail:"Modern Academy for Computer Science · ID: MACS-GDG26-EYAD-9U8ZXF", color:"var(--mint)",
-      alt:"Google Developer Groups on Campus certificate of completion for Shrouq, Data Analysis Track, 2026" },
+      alt:"Google Developer Groups on Campus certificate of completion for Shrouq Ahmed, Data Analysis Track, 2026" },
     { img:"assets/images/cert-ibm.jpg", title:"Data Engineering Essentials", issuer:"IBM · Coursera",
       date:"Issued 25 May 2026", detail:"IBM Developer Skills Network", color:"var(--violet)",
-      alt:"IBM certificate issued 25 May 2026: Shrouq satisfied the requirements for Data Engineering Essentials" },
+      alt:"IBM certificate issued 25 May 2026: Shrouq Ahmed satisfied the requirements for Data Engineering Essentials" },
     { img:"assets/images/cert-365.jpg", title:"The Machine Learning Process A–Z", issuer:"365 Data Science",
       date:"Issued 18 November 2026", detail:"7.5 CPE credits · Information Technology", color:"var(--pink)",
       alt:"365 Data Science certificate of achievement issued 18 November 2026 for the Machine Learning Process A-Z course" },
     { img:"assets/images/cert-itida-gigs.jpg", title:"ITIDA Gigs — Freelance Training Program", issuer:"ITIDA · eyouth",
       date:"3-month program", detail:"Graduated with the skills to work as a freelancer", color:"var(--amber)",
-      alt:"ITIDA and eyouth certificate: Shrouq graduated from the 3-month ITIDA Gigs freelance training program" },
+      alt:"ITIDA and eyouth certificate: Shrouq Ahmed graduated from the 3-month ITIDA Gigs freelance training program" },
     { img:"assets/images/cert-vibe.jpg", title:"Vibe Coding for Freelancing", issuer:"ITIDA · TIEC · Creativa · AMIT",
       date:"23–26 August 2026", detail:"28 hours", color:"var(--coral)",
       alt:"ITIDA certificate of achievement for 28 hours of Vibe Coding for Freelancing, 23 to 26 August 2026" }
